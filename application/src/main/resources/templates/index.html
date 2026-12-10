@@ -110,7 +110,9 @@
                     <a th:href="@{/routines/{id}(id=${routine.routineId})}">
                         <h1 class="text-2xl font-bold text-green-800 mb-4 font-ubuntu">[[${routine.title}]]</h1>
                         <span th:each="tag : ${routine.tags}" class="inline-flex items-center rounded-md bg-green-200 px-2 py-1 text-xs font-medium text-green-700 ring-1 ring-green-600/20 ring-inset mx-1 mb-2">[[${tag}]]</span>
-                        <img class="h-[10rem] w-auto m-auto" th:src="${routine.titleImage}"/>
+                        <div class="h-[10rem] w-auto m-auto">
+                            <div th:replace="~{fragments/routineSvgImages :: portraitRoutineImageSvg(ballLayout=${routine.defaultBallsLayout})}"></div>
+                        </div>
                     </a>
                 </div>
             </div>
@@ -194,15 +196,17 @@
                 SAMPLE ROUTINE
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl m-auto p-6 rounded-lg shadow-md border-solid border-2 border-neutral-500">
-                <img th:if="${routine.otherImages.size() == 1}" class="h-routine w-auto mt-0 m-auto" th:src="${routine.otherImages.get(0)}"/>
-                <div th:if="${routine.otherImages.size() > 1}" class="routine-image-slider h-routine w-auto mt-0 m-auto">
+                <div th:if="${routine.getAllBallLayouts().size() == 1}" class="h-routine w-auto mt-0 m-auto">
+                    <div th:replace="~{fragments/routineSvgImages :: portraitRoutineImageSvg(ballLayout=${routine.defaultBallsLayout})}"></div>
+                </div>
+                <div th:if="${routine.getAllBallLayouts().size() > 1}" class="routine-image-slider h-routine w-auto mt-0 m-auto">
                     <div class="slider">
 
-                        <button th:each="otherImage,iter : ${routine.otherImages}" class="slideNumberButton">[[${iter.index + 1}]]</button>
+                        <button th:each="ballLayout,iter : ${routine.getAllBallLayouts()}" class="slideNumberButton">[[${iter.index + 1}]]</button>
 
                         <div class="slides" id="slidesContainer">
-                            <div th:each="otherImage,iter : ${routine.otherImages}" class="slide">
-                                <img th:src="${routine.otherImages.get(iter.index)}">
+                            <div th:each="ballLayout,iter : ${routine.getAllBallLayouts()}" class="slide">
+                                <div th:replace="~{fragments/routineSvgImages :: portraitRoutineImageSvg}"></div>
                             </div>
                         </div>
                     </div>

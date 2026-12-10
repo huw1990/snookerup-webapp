@@ -6,10 +6,16 @@
     "The reds should be arranged in a \"V\" or triangle, but with the middle reds in each line slightly further out, to give the shape a \"bulge\"",
     "Throughout the routine, each red should be potted with the white within (or near enough) the triangle formed by the reds, to make required position more difficult, and to reduce the distance the white will travel."
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/5-reds-within-triangle-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/5-reds-within-triangle.png"
-  ],
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+      {"w": 0.496550, "l": 0.730372, "colour": "RED"},
+      {"w": 0.393750, "l": 0.757797, "colour": "RED"},
+      {"w": 0.603750, "l": 0.757797, "colour": "RED"},
+      {"w": 0.326250, "l": 0.805221, "colour": "RED"},
+      {"w": 0.682500, "l": 0.805221, "colour": "RED"}
+    ]
+  },
   "tags": [
     "break-building",
     "positional-play"

@@ -25,17 +25,11 @@ public class Routine {
     /** List containing individual lines that describe the routine and what to do. */
     private List<String> descriptionLines = new ArrayList<>();
 
-    /** List containing individual lines that describe variations that make the routine easier. */
-    private List<String> variationsLinesEasier = new ArrayList<>();
+    /** The main ball layout for this routine. */
+    private BallLayout defaultBallsLayout;
 
-    /** List containing individual lines that describe variations that make the routine harder. */
-    private List<String> variationsLinesHarder = new ArrayList<>();
-
-    /** The title image for the routine, used on the routines overview page. Should be in landscape. */
-    private String titleImage;
-
-    /** Other images that describe the routine, used on the routine info page. Should be in portrait. */
-    private List<String> otherImages;
+    /** Any other ball layouts for this routine, outside of the default. Useful for showing variations. */
+    private List<BallLayout> otherBallLayouts = new ArrayList<>();
 
     /** A list of tags that describe the routine. */
     private List<String> tags = new ArrayList<>();
@@ -51,6 +45,17 @@ public class Routine {
 
     /** A list of external links, e.g. to other snooker websites or YouTube videos. */
     private List<ExternalLink> externalLinks = new ArrayList<>();
+
+    public List<BallLayout> getAllBallLayouts() {
+        List<BallLayout> combined = new ArrayList<>();
+        if (defaultBallsLayout != null) {
+            combined.add(defaultBallsLayout);
+        }
+        if (otherBallLayouts != null) {
+            combined.addAll(otherBallLayouts);
+        }
+        return List.copyOf(combined);
+    }
 
     /**
      * Verifies if the provided score is valid for this routine. Includes checking the routine ID matches, as well as

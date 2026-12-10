@@ -7,10 +7,61 @@
     "Pot the balls in order (i.e. red, colour, red, and so on), trying to make as high a break as possible.",
     "This is a good break building routine, and useful for focusing on blacks, because the pink can't be potted, at least not initially."
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-caged-pink-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-caged-pink.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-caged-pink-five-reds.png"
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+      {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+      {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+      {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+      {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+      {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+      {"w": 0.351033, "l": 0.653926, "colour": "RED"},
+      {"w": 0.496550, "l": 0.653926, "colour": "RED"},
+      {"w": 0.642067, "l": 0.653926, "colour": "RED"},
+
+      {"w": 0.351033, "l": 0.730372, "colour": "RED"},
+      {"w": 0.642067, "l": 0.730372, "colour": "RED"},
+
+      {"w": 0.351033, "l": 0.806818, "colour": "RED"},
+      {"w": 0.496550, "l": 0.806818, "colour": "RED"},
+      {"w": 0.642067, "l": 0.806818, "colour": "RED"}
+    ]
+  },
+  "otherBallLayouts": [
+    {
+      "balls": [
+        {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+        {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+        {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+        {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+        {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+        {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+        {"w": 0.351033, "l": 0.730372, "colour": "RED"},
+        {"w": 0.642067, "l": 0.730372, "colour": "RED"},
+
+        {"w": 0.351033, "l": 0.806818, "colour": "RED"},
+        {"w": 0.496550, "l": 0.806818, "colour": "RED"},
+        {"w": 0.642067, "l": 0.806818, "colour": "RED"}
+      ]
+    },
+    {
+      "balls": [
+        {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+        {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+        {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+        {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+        {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+        {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+        {"w": 0.351033, "l": 0.653926, "colour": "RED"},
+        {"w": 0.642067, "l": 0.653926, "colour": "RED"},
+
+        {"w": 0.351033, "l": 0.806818, "colour": "RED"},
+        {"w": 0.642067, "l": 0.806818, "colour": "RED"}
+      ]
+    }
   ],
   "tags": [
     "break-building",
@@ -21,7 +72,7 @@
     "cushionLimit": true,
     "unitNumbers": {
       "min": 3,
-      "max": 15
+      "max": 8
     },
     "potInOrder": true
   }

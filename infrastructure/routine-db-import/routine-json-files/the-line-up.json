@@ -6,12 +6,70 @@
     "Pot the balls in order (i.e. red, colour, red, and so on), trying to make as high a break as possible.",
     "Placement of the reds is up to you. Typically they are evenly spaced, including one or two above the blue, but advanced players often like to bunch the reds as much around the black as possible."
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-line-up-normal-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-line-up-normal.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-line-up-by-black.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-line-up-seven-reds.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/the-line-up-three-reds.png"
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+      {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+      {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+      {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+      {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+      {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+      {"w": 0.496550, "l": 0.899202, "colour": "RED"},
+      {"w": 0.496550, "l": 0.920305, "colour": "RED"},
+      {"w": 0.496550, "l": 0.941408, "colour": "RED"},
+
+      {"w": 0.496550, "l": 0.856996, "colour": "RED"},
+      {"w": 0.496550, "l": 0.835893, "colour": "RED"},
+      {"w": 0.496550, "l": 0.814790, "colour": "RED"},
+      {"w": 0.496550, "l": 0.793687, "colour": "RED"},
+      {"w": 0.496550, "l": 0.772584, "colour": "RED"},
+      {"w": 0.496550, "l": 0.751481, "colour": "RED"},
+
+      {"w": 0.496550, "l": 0.705751, "colour": "RED"},
+      {"w": 0.496550, "l": 0.681130, "colour": "RED"},
+      {"w": 0.496550, "l": 0.656509, "colour": "RED"},
+      {"w": 0.496550, "l": 0.631888, "colour": "RED"},
+      {"w": 0.496550, "l": 0.607267, "colour": "RED"},
+      {"w": 0.496550, "l": 0.582646, "colour": "RED"}
+    ]
+  },
+  "otherBallLayouts": [
+    {
+      "balls": [
+        {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+        {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+        {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+        {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+        {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+        {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+        {"w": 0.496550, "l": 0.841167, "colour": "RED"},
+        {"w": 0.496550, "l": 0.804235, "colour": "RED"},
+        {"w": 0.496550, "l": 0.767303, "colour": "RED"}
+      ]
+    },
+    {
+      "balls": [
+        {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+        {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+        {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+        {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+        {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+        {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+        {"w": 0.496550, "l": 0.841167, "colour": "RED"},
+        {"w": 0.496550, "l": 0.804235, "colour": "RED"},
+        {"w": 0.496550, "l": 0.767303, "colour": "RED"},
+
+        {"w": 0.496550, "l": 0.693440, "colour": "RED"},
+        {"w": 0.496550, "l": 0.656508, "colour": "RED"},
+        {"w": 0.496550, "l": 0.619576, "colour": "RED"},
+        {"w": 0.496550, "l": 0.582644, "colour": "RED"},
+        {"w": 0.496550, "l": 0.545712, "colour": "RED"},
+        {"w": 0.496550, "l": 0.464101, "colour": "RED"}
+      ]
+    }
   ],
   "tags": [
     "break-building",

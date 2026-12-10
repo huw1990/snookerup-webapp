@@ -27,17 +27,16 @@
         "type": "string"
       }
     },
-    "titleImage": {
-      "description": "The headline image filename for the routine (matching the file in src/main/resources/static/), typically more of a thumbnail, smaller resolution image, in landscape",
-      "type": "string"
+    "defaultBallsLayout": {
+      "description": "The standard layout for the routine, in portrait, with the baulk end at the top.",
+      "$ref": "#/definitions/BallLayout"
     },
-    "otherImages": {
-      "description": "A collection of image filenames (matching files that exist in src/main/resources/static) that illustrate how to set up the routine, typically in portrait",
+    "otherBallLayouts": {
+      "description": "An array of alternative ball layouts, in portrait, e.g. for variations such as using less reds.",
       "type": "array",
       "items": {
-        "type": "string"
-      },
-      "uniqueItems": true
+        "$ref": "#/definitions/BallLayout"
+      }
     },
     "tags": {
       "description": "A collection of tags/labels that describe the routine and can be used by users to search",
@@ -109,5 +108,42 @@
       }
     }
   },
-  "required": ["title", "descriptionLines", "titleImage", "variations"]
+  "required": ["title", "descriptionLines", "defaultBallLayout", "variations"],
+  "definitions": {
+    "BallLayout": {
+      "type": "object",
+      "properties": {
+        "layoutName": {
+          "type": "string",
+          "description": "Optional name for this variation, e.g., '6-Red Variation'"
+        },
+        "balls": {
+          "type": "array",
+          "description": "List of balls and their normalised coordinates.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "w": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "l": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "colour": {
+                "type": "string",
+                "enum": ["WHITE", "YELLOW", "GREEN", "BROWN", "BLUE", "PINK", "BLACK", "RED"]
+              }
+
+            },
+            "required": ["w", "l", "colour"]
+          }
+        }
+      },
+      "required": ["balls"]
+    }
+  }
 }

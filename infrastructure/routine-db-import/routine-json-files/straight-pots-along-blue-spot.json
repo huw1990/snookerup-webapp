@@ -4,10 +4,25 @@
   "descriptionLines": [
     "Practise long potting and good cueing by placing a number of balls in the line of the middle pockets and blue spot, then on each shot line the white up with your hand so the shot is dead straight, then try to pot as many as you can"
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/straight-pots-along-blue-spot-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/straight-pots-along-blue-spot.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/straight-pots-along-blue-spot-3.png"
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.221900, "l": 0.501033, "colour": "RED"},
+      {"w": 0.313450, "l": 0.501033, "colour": "RED"},
+      {"w": 0.405000, "l": 0.501033, "colour": "RED"},
+      {"w": 0.496550, "l": 0.501033, "colour": "RED"},
+      {"w": 0.588100, "l": 0.501033, "colour": "RED"},
+      {"w": 0.679650, "l": 0.501033, "colour": "RED"},
+      {"w": 0.771200, "l": 0.501033, "colour": "RED"}
+    ]
+  },
+  "otherBallLayouts": [
+    {
+      "balls": [
+        {"w": 0.313450, "l": 0.501033, "colour": "RED"},
+        {"w": 0.496550, "l": 0.501033, "colour": "RED"},
+        {"w": 0.679650, "l": 0.501033, "colour": "RED"}
+      ]
+    }
   ],
   "tags": [
     "straight-cueing",
@@ -20,6 +35,12 @@
       "min": 3,
       "max": 21
     },
-    "ballStriking": ["Screw", "Deep screw", "Stun", "Stun run through", "Top"]
+    "ballStriking": [
+      "Screw",
+      "Deep screw",
+      "Stun",
+      "Stun run through",
+      "Top"
+    ]
   }
 }

@@ -7,12 +7,87 @@
     "The typical placement sees 5 reds in a line between pink and black, then five reds each in a line either side of the pink to the side cushion.",
     "Alternative placements of the reds include placing some below the black instead of on the \"wings\"."
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/t-line-up-normal-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/t-line-up-normal.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/t-line-up-more-around-black.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/t-line-up-10-reds.png",
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/t-line-up-8-reds-spread.png"
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+      {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+      {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+      {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+      {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+      {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+      {"w": 0.496550, "l": 0.853478, "colour": "RED"},
+      {"w": 0.496550, "l": 0.828857, "colour": "RED"},
+      {"w": 0.496550, "l": 0.804236, "colour": "RED"},
+      {"w": 0.496550, "l": 0.779615, "colour": "RED"},
+      {"w": 0.496550, "l": 0.754994, "colour": "RED"},
+
+      {"w": 0.433114, "l": 0.730372, "colour": "RED"},
+      {"w": 0.369678, "l": 0.730372, "colour": "RED"},
+      {"w": 0.306242, "l": 0.730372, "colour": "RED"},
+      {"w": 0.242806, "l": 0.730372, "colour": "RED"},
+      {"w": 0.179370, "l": 0.730372, "colour": "RED"},
+
+      {"w": 0.559986, "l": 0.730372, "colour": "RED"},
+      {"w": 0.623422, "l": 0.730372, "colour": "RED"},
+      {"w": 0.686858, "l": 0.730372, "colour": "RED"},
+      {"w": 0.750294, "l": 0.730372, "colour": "RED"},
+      {"w": 0.813730, "l": 0.730372, "colour": "RED"}
+    ]
+  },
+  "otherBallLayouts": [
+    {
+      "balls": [
+        {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+        {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+        {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+        {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+        {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+        {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+        {"w": 0.496550, "l": 0.899202, "colour": "RED"},
+        {"w": 0.496550, "l": 0.920305, "colour": "RED"},
+        {"w": 0.496550, "l": 0.941408, "colour": "RED"},
+
+        {"w": 0.496550, "l": 0.856996, "colour": "RED"},
+        {"w": 0.496550, "l": 0.835893, "colour": "RED"},
+        {"w": 0.496550, "l": 0.814790, "colour": "RED"},
+        {"w": 0.496550, "l": 0.793687, "colour": "RED"},
+        {"w": 0.496550, "l": 0.772584, "colour": "RED"},
+        {"w": 0.496550, "l": 0.751481, "colour": "RED"},
+
+        {"w": 0.407740, "l": 0.730372, "colour": "RED"},
+        {"w": 0.318930, "l": 0.730372, "colour": "RED"},
+        {"w": 0.230120, "l": 0.730372, "colour": "RED"},
+
+        {"w": 0.585360, "l": 0.730372, "colour": "RED"},
+        {"w": 0.674170, "l": 0.730372, "colour": "RED"},
+        {"w": 0.762980, "l": 0.730372, "colour": "RED"}
+      ]
+    },
+    {
+      "balls": [
+        {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+        {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+        {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+        {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+        {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+        {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+        {"w": 0.496550, "l": 0.853478, "colour": "RED"},
+        {"w": 0.496550, "l": 0.828857, "colour": "RED"},
+        {"w": 0.496550, "l": 0.804236, "colour": "RED"},
+        {"w": 0.496550, "l": 0.779615, "colour": "RED"},
+
+        {"w": 0.433114, "l": 0.730372, "colour": "RED"},
+        {"w": 0.369678, "l": 0.730372, "colour": "RED"},
+        {"w": 0.306242, "l": 0.730372, "colour": "RED"},
+
+        {"w": 0.559986, "l": 0.730372, "colour": "RED"},
+        {"w": 0.623422, "l": 0.730372, "colour": "RED"},
+        {"w": 0.686858, "l": 0.730372, "colour": "RED"}
+      ]
+    }
   ],
   "tags": [
     "break-building",

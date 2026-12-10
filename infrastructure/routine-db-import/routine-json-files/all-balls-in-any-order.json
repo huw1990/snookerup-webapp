@@ -5,10 +5,31 @@
     "A good warm-up routine to get your cue arm going, dot the balls in a random order around the table and pot them in whatever order you want.",
     "Not having to plan red-colour-red-colour (and so on) makes position easier, but it can get tricky when you get down to the last few pots."
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/all-balls-in-any-order-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/all-balls-in-any-order.png"
-  ],
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.251250, "l": 0.530120, "colour": "YELLOW"},
+      {"w": 0.558750, "l": 0.805221, "colour": "GREEN"},
+      {"w": 0.465000, "l": 0.393574, "colour": "BROWN"},
+      {"w": 0.712500, "l": 0.600402, "colour": "BLUE"},
+      {"w": 0.697500, "l": 0.435743, "colour": "PINK"},
+      {"w": 0.483750, "l": 0.588353, "colour": "BLACK"},
+      {"w": 0.307500, "l": 0.301205, "colour": "RED"},
+      {"w": 0.570000, "l": 0.309237, "colour": "RED"},
+      {"w": 0.690000, "l": 0.363454, "colour": "RED"},
+      {"w": 0.408750, "l": 0.465863, "colour": "RED"},
+      {"w": 0.682500, "l": 0.485944, "colour": "RED"},
+      {"w": 0.596250, "l": 0.538153, "colour": "RED"},
+      {"w": 0.300000, "l": 0.590361, "colour": "RED"},
+      {"w": 0.356250, "l": 0.670683, "colour": "RED"},
+      {"w": 0.258750, "l": 0.730924, "colour": "RED"},
+      {"w": 0.303750, "l": 0.825301, "colour": "RED"},
+      {"w": 0.543750, "l": 0.901606, "colour": "RED"},
+      {"w": 0.465000, "l": 0.742972, "colour": "RED"},
+      {"w": 0.585000, "l": 0.670683, "colour": "RED"},
+      {"w": 0.746250, "l": 0.744980, "colour": "RED"},
+      {"w": 0.716250, "l": 0.847390, "colour": "RED"}
+    ]
+  },
   "tags": [
     "positional-play"
   ],

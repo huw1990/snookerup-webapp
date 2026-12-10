@@ -42,7 +42,8 @@ public class WebSecurityConfig {
                                 "/routines-frag",
                                 "/register*",
                                 "/manifest.json",
-                                "/icons/**")
+                                "/icons/**",
+                                "/error")
                         .permitAll()
                         .anyRequest().authenticated())
                 .logout(logout -> logout.logoutSuccessHandler(logoutSuccessHandler));

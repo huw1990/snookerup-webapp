@@ -23,3 +23,17 @@ To run with all the defaults, you still must specify user, pwd, and authSource:
 Or with custom values:
 
 `node import-json.mjs --uri "mongodb+srv://user:pass@cluster.mongodb.net/" --db store_db --collection products --dir ./data_imports --user user --pwd password --authSource admin`
+
+### Dropping Existing Routines Before Re-Importing
+
+A potentially common use case, e.g. to be used if there is a breaking change in the format of routine JSON files, would
+be to drop the entire collection of routines before re-importing the entire catalogue (potentially in a different
+format). This can be achieved using the "DROP_COLLECTION" environment (i.e. setting to true), in the following way:
+
+When running Node directly:
+
+`DROP_COLLECTION=true node import-json.mjs ...`
+
+When running in Docker:
+
+`docker run --rm -e DROP_COLLECTION=DROP_VAL ...`

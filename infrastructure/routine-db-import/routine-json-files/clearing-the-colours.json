@@ -4,10 +4,16 @@
   "descriptionLines": [
     "Put all colours on their spots, then try to clear them in order, i.e. yellow, green, brown, blue, pink, black."
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/clearing-the-colours-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/clearing-the-colours.png"
-  ],
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+      {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+      {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+      {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+      {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+      {"w": 0.496550, "l": 0.878099, "colour": "BLACK"}
+    ]
+  },
   "tags": [
     "match-situations",
     "positional-play"

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<div th:fragment="portraitRoutineImageSvg">
+    <div class="table-container">
+        <svg class="svg-overlay" viewBox="0 0 4058 7744" xmlns="http://www.w3.org/2000/svg">
+            <g id="balls">
+                <th:block th:each="ball : ${ballLayout.getBalls()}">
+                    <circle th:cx="${ball.getPortraitXCoordinateForSize(4058)}"
+                            th:cy="${ball.getPortraitYCoordinateForSize(7744)}"
+                            r="52"
+                            th:fill="${ball.colour()}"
+                            th:stroke="${ball.colour().getBorderHexCode()}"
+                            stroke-width="6"/>
+                </th:block>
+            </g>
+        </svg>
+    </div>
+</div>
+<div th:fragment="landscapeRoutineImageSvg">
+    <div class="table-container-ls">
+        <svg class="svg-overlay" viewBox="0 0 7744 4058" xmlns="http://www.w3.org/2000/svg">
+            <g id="balls">
+                <th:block th:each="ball : ${routine.getDefaultBallsLayout().getBalls()}">
+                    <circle th:cx="${ball.getLandscapeXCoordinateForSize(7744)}"
+                            th:cy="${ball.getLandscapeYCoordinateForSize(4058)}"
+                            r="52"
+                            th:fill="${ball.colour()}"
+                            th:stroke="${ball.colour().getBorderHexCode()}"
+                            stroke-width="6"/>
+                </th:block>
+            </g>
+        </svg>
+    </div>
+</div>
+</html>

@@ -8,10 +8,15 @@
     "Pot the next red, coming off just the bottom cushion again if necessary, but again leaving yourself high on the black, where you then pot the black and again come off just the top cushion to be high on the next red.",
     "This is a relatively advanced routine because it requires pinpoint position on every shot, due to the restrictions on what cushions you're allowed to hit and what parts of the table the white is allowed in."
   ],
-  "titleImage": "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/high-blacks-back-up-to-reds-ls.png",
-  "otherImages": [
-    "https://snookerup-routine-images.s3.eu-west-2.amazonaws.com/high-blacks-back-up-to-reds.png"
-  ],
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+      {"w": 0.496550, "l": 0.730372, "colour": "RED"},
+      {"w": 0.496550, "l": 0.681130, "colour": "RED"},
+      {"w": 0.496550, "l": 0.779615, "colour": "RED"},
+      {"w": 0.496550, "l": 0.828857, "colour": "RED"}
+    ]
+  },
   "tags": [
     "match-situations",
     "positional-play"
