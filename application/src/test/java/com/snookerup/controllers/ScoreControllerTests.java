@@ -205,6 +205,79 @@ class ScoreControllerTests {
     }
 
     @Test
+    public void getScores_Should_RedirectToFirstPage_When_PageNumberBelowOne() {
+        // Define variables
+        LocalDateTime from = LocalDateTime.of(2026, 9, 21, 10, 0);
+        LocalDateTime to = LocalDateTime.of(2026, 12, 21, 10, 0);
+
+        // Set mock expectations
+        when(mockRoutineService.getRoutineById(ROUTINE_ID)).thenReturn(Optional.of(mockRoutine1));
+
+        // Execute method under test
+        String returnedPage = scoreController.getScores(mockModel, Optional.of(ROUTINE_ID), Optional.of(0),
+                Optional.of(from), Optional.of(to), Optional.empty(), Optional.empty(),
+                Optional.empty(), Optional.empty(), Optional.empty(),
+                Optional.empty(), mockOidcUser);
+
+        // Verify
+        assertEquals(REDIRECT_PREFIX + SCORES_PAGE_URL_START + "routineId=" + ROUTINE_ID
+                + "&pageNumber=1&from=2026-09-21T10:00&to=2026-12-21T10:00", returnedPage);
+        verifyNoInteractions(mockScoreService);
+    }
+
+    @Test
+    public void getScores_Should_RedirectToLastPage_When_PageNumberBeyondTotalPages() {
+        // Define variables
+        LocalDateTime from = LocalDateTime.of(2026, 9, 21, 10, 0);
+        LocalDateTime to = LocalDateTime.of(2026, 12, 21, 10, 0);
+        ScorePageRequestParams requestParams = new ScorePageRequestParams(USERNAME, ROUTINE_ID, 11,
+                from, to, true, 3, null, null, null,
+                BallStriking.DEEP_SCREW.getValue());
+
+        // Set mock expectations
+        when(mockRoutineService.getRoutineById(ROUTINE_ID)).thenReturn(Optional.of(mockRoutine1));
+        when(mockScoreService.getScorePageForParams(requestParams)).thenReturn(mockScorePage);
+        when(mockScorePage.getTotalPages()).thenReturn(4);
+
+        // Execute method under test
+        String returnedPage = scoreController.getScores(mockModel, Optional.of(ROUTINE_ID), Optional.of(11),
+                Optional.of(from), Optional.of(to), Optional.of(true), Optional.of(3),
+                Optional.empty(), Optional.empty(), Optional.empty(),
+                Optional.of(BallStriking.DEEP_SCREW.getValue()), mockOidcUser);
+
+        // Verify
+        assertEquals(REDIRECT_PREFIX + SCORES_PAGE_URL_START + "routineId=" + ROUTINE_ID
+                + "&pageNumber=4&from=2026-09-21T10:00&to=2026-12-21T10:00&loop=true&cushionLimit=3"
+                + "&ballStriking=Deep%20screw", returnedPage);
+        verify(mockModel, never()).addAttribute(eq("pageOfScores"), any());
+    }
+
+    @Test
+    public void getScores_Should_DisplayScores_When_PageNumberBeyondTotalPagesButNoResults() {
+        // Define variables
+        LocalDateTime from = LocalDateTime.now().minusWeeks(1);
+        LocalDateTime to = LocalDateTime.now();
+        ScorePageRequestParams requestParams = new ScorePageRequestParams(USERNAME, ROUTINE_ID, 2,
+                from, to, null, null, null, null, null,
+                null);
+
+        // Set mock expectations
+        when(mockRoutineService.getRoutineById(ROUTINE_ID)).thenReturn(Optional.of(mockRoutine1));
+        when(mockScoreService.getScorePageForParams(requestParams)).thenReturn(mockScorePage);
+        when(mockScorePage.getTotalPages()).thenReturn(0);
+
+        // Execute method under test
+        String returnedPage = scoreController.getScores(mockModel, Optional.of(ROUTINE_ID), Optional.of(2),
+                Optional.of(from), Optional.of(to), Optional.empty(), Optional.empty(),
+                Optional.empty(), Optional.empty(), Optional.empty(),
+                Optional.empty(), mockOidcUser);
+
+        // Verify
+        assertEquals(SCORES_PAGE, returnedPage);
+        verify(mockModel).addAttribute("pageOfScores", mockScorePage);
+    }
+
+    @Test
     public void getAddNewScore_Should_ReturnAddScoreWithSelectedRoutine_When_ValidRoutineIdProvided() {
         // Define variables
 

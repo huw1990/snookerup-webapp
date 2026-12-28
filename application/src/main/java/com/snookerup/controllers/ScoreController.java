@@ -21,6 +21,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
+import org.springframework.web.util.UriComponentsBuilder;
 
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
@@ -119,20 +120,67 @@ public class ScoreController {
             log.debug("Redirecting to {}", redirect);
             return redirect;
         }
+        ScorePageRequestParams params = new ScorePageRequestParams(user.getName(), routineId.get(),
+                pageNumber.get(), from.get(), to.get(), loop.orElse(null), cushionLimit.orElse(null),
+                unitNumber.orElse(null), potInOrder.orElse(null), stayOnOneSideOfTable.orElse(null),
+                ballStriking.orElse(null));
+        if (params.pageNumber() < 1) {
+            // Page numbers start at 1, so send the user to the first page with the same filters
+            String redirect = buildScoresPageRedirect(params, 1);
+            log.debug("Page number {} is below 1, redirecting to {}", params.pageNumber(), redirect);
+            return redirect;
+        }
+        ScorePage scorePage = scoreService.getScorePageForParams(params);
+        if (scorePage.getTotalPages() > 0 && params.pageNumber() > scorePage.getTotalPages()) {
+            // Page number is past the end of the results, so send the user to the last page with the same filters
+            String redirect = buildScoresPageRedirect(params, scorePage.getTotalPages());
+            log.debug("Page number {} is beyond the last page ({}), redirecting to {}", params.pageNumber(),
+                    scorePage.getTotalPages(), redirect);
+            return redirect;
+        }
         routineFromId.ifPresent((routine) -> {
             log.debug("selectedRoutineId={}", routine.getRoutineId());
             model.addAttribute("selectedRoutineId", routine.getRoutineId());
             model.addAttribute("selectedRoutine", routine);
         });
-        ScorePageRequestParams params = new ScorePageRequestParams(user.getName(), routineId.get(),
-                pageNumber.orElse(1), from.get(), to.get(), loop.orElse(null), cushionLimit.orElse(null),
-                unitNumber.orElse(null), potInOrder.orElse(null), stayOnOneSideOfTable.orElse(null),
-                ballStriking.orElse(null));
-        ScorePage scorePage = scoreService.getScorePageForParams(params);
         model.addAttribute("pageOfScores", scorePage);
         model.addAttribute("fromTime", String.valueOf(from.get()));
         model.addAttribute("toTime", String.valueOf(to.get()));
         return "scores/scores";
+    }
+
+    /**
+     * Builds a redirect to the scores page for the provided params, but with a different page number. Any optional
+     * variation filters are kept, so the user sees the same search.
+     * @param params The params of the current request
+     * @param pageNumber The page number to redirect to
+     * @return The redirect view name
+     */
+    private String buildScoresPageRedirect(ScorePageRequestParams params, int pageNumber) {
+        UriComponentsBuilder builder = UriComponentsBuilder.fromPath("/scores")
+                .queryParam("routineId", params.routineId())
+                .queryParam("pageNumber", pageNumber)
+                .queryParam("from", params.from())
+                .queryParam("to", params.to());
+        if (params.loop() != null) {
+            builder.queryParam("loop", params.loop());
+        }
+        if (params.cushionLimit() != null) {
+            builder.queryParam("cushionLimit", params.cushionLimit());
+        }
+        if (params.unitNumber() != null) {
+            builder.queryParam("unitNumber", params.unitNumber());
+        }
+        if (params.potInOrder() != null) {
+            builder.queryParam("potInOrder", params.potInOrder());
+        }
+        if (params.stayOnOneSideOfTable() != null) {
+            builder.queryParam("stayOnOneSideOfTable", params.stayOnOneSideOfTable());
+        }
+        if (params.ballStriking() != null) {
+            builder.queryParam("ballStriking", params.ballStriking());
+        }
+        return "redirect:" + builder.encode().build().toUriString();
     }
 
     /**

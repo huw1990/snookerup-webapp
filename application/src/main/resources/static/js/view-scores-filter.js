@@ -9,7 +9,7 @@ window.addEventListener('load', function() {
         console.log(queryString);
         const urlParams = new URLSearchParams(queryString);
         const routineId = urlParams.get('routineId');
-        const pageNumber = urlParams.get('pageNumber');
+        const pageNumber = parseInt(urlParams.get('pageNumber'), 10) || 1;
         const from = urlParams.get('from');
         const to = urlParams.get('to');
         const loop = urlParams.get('loop');
