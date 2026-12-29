@@ -8,6 +8,23 @@ db.routines.insertMany([
         descriptionLines: [
             'Put all colours on their spots, then try to clear them in order, i.e. yellow, green, brown, blue, pink, black.'
         ],
+        externalLinks: [
+            {
+                label: 'Stephen Hendry\'s Cue Tips - 4 Practice Routines To Improve Your Snooker Game Fast!',
+                url: 'https://www.youtube.com/watch?v=DL-nE3GTgEM',
+                type: 'youtube'
+            },
+            {
+                label: 'Stephen Hendry\'s Cue Tips - Don\'t Make These Mistakes When Clearing the Colours',
+                url: 'https://www.youtube.com/watch?v=lthLtUJawq0',
+                type: 'youtube'
+            },
+            {
+                label: 'Shaun Murphy Snooker - The Perfect Colour Clearance',
+                url: 'https://www.youtube.com/watch?v=iEm3W3HsPf0',
+                type: 'youtube'
+            }
+        ],
         defaultBallsLayout: {
             balls: [
                 {w: 0.352390, l: 0.228306, colour: 'YELLOW'},
@@ -112,6 +129,23 @@ db.routines.insertMany([
             'Pot the balls in order (i.e. red, colour, red, and so on), trying to make as high a break as possible.',
             'Placement of the reds is up to you. Typically they are evenly spaced, including one or two above the blue, but advanced players often like to bunch the reds as much around the black as possible.'
         ],
+        externalLinks: [
+            {
+                label: 'Stephen Hendry\'s Cue Tips - Stephen Hendry\'s Number 1 Routine To IMPROVE Cue Ball Control',
+                url: 'https://www.youtube.com/watch?v=Zz6Afney-fo',
+                type: 'youtube'
+            },
+            {
+                label: 'Shaun Murphy Snooker - The Line Up',
+                url: 'https://www.youtube.com/watch?v=3CKs5pmfss4',
+                type: 'youtube'
+            },
+            {
+                label: 'Barry Stark Snooker Coach - 35. Cue Ball Control - A popular practice routine',
+                url: 'https://www.youtube.com/watch?v=_GXJi8o19bg',
+                type: 'youtube'
+            }
+        ],
         defaultBallsLayout: {
             balls: [
                 {w: 0.352390, l: 0.228306, colour: 'YELLOW'},
@@ -179,7 +213,6 @@ db.routines.insertMany([
         ],
         tags: [ 'break-building', 'positional-play' ],
         variations: {
-            loop: true,
             cushionLimit: true,
             unitNumbers: { min: 3, max: 15 },
             potInOrder: true,
@@ -195,6 +228,13 @@ db.routines.insertMany([
             'Pot the balls in order (i.e. red, colour, red, and so on), trying to make as high a break as possible.',
             'The typical placement sees 5 reds in a line between pink and black, then five reds each in a line either side of the pink to the side cushion.',
             'Alternative placements of the reds include placing some below the black instead of on the "wings".'
+        ],
+        externalLinks: [
+            {
+                label: 'Shaun Murphy Snooker - The T',
+                url: 'https://www.youtube.com/watch?v=vGclFsrcrlg',
+                type: 'youtube'
+            }
         ],
         defaultBallsLayout: {
             balls: [
@@ -296,6 +336,13 @@ db.routines.insertMany([
             'Pot the balls in order (i.e. red, colour, red, and so on), trying to make as high a break as possible.',
             'Put the reds in lines between the pink and all middle/black pockets, close to the pink. If you use all 15 reds, this should be one line of three reds, and three lines of four reds, the line with the odd red is up to you.',
             'Alternative placements of the reds include placing some below the black instead of on the "wings".'
+        ],
+        externalLinks: [
+            {
+                label: 'Shaun Murphy Snooker - The X',
+                url: 'https://www.youtube.com/watch?v=sQnm8A7mqac',
+                type: 'youtube'
+            }
         ],
         defaultBallsLayout: {
             balls: [

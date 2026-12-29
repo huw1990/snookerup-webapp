@@ -1,0 +1,33 @@
+{
+  "routineId": "basic-potting-practice",
+  "title": "Basic Potting Practice",
+  "descriptionLines": [
+    "A good routine for beginners, this routine focuses on one thing and one thing only: potting.",
+    "Place all 15 reds in the middle of the table (down the spots, from brown to black spot), then place the white wherever you want and try to pot a red.",
+    "After each pot attempt, take the red off the table, then place the white wherever you want and attempt another pot. Continue for every red.",
+    "The key point to remember for this routine is to not overthink and try to much; just concentrate on trying to pot the balls!"
+  ],
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.496550, "l": 0.228306, "colour": "RED"},
+      {"w": 0.496550, "l": 0.274720, "colour": "RED"},
+      {"w": 0.496550, "l": 0.321134, "colour": "RED"},
+      {"w": 0.496550, "l": 0.367548, "colour": "RED"},
+      {"w": 0.496550, "l": 0.413962, "colour": "RED"},
+      {"w": 0.496550, "l": 0.460376, "colour": "RED"},
+      {"w": 0.496550, "l": 0.506790, "colour": "RED"},
+      {"w": 0.496550, "l": 0.553204, "colour": "RED"},
+      {"w": 0.496550, "l": 0.599618, "colour": "RED"},
+      {"w": 0.496550, "l": 0.646032, "colour": "RED"},
+      {"w": 0.496550, "l": 0.692446, "colour": "RED"},
+      {"w": 0.496550, "l": 0.738860, "colour": "RED"},
+      {"w": 0.496550, "l": 0.785274, "colour": "RED"},
+      {"w": 0.496550, "l": 0.831688, "colour": "RED"},
+      {"w": 0.496550, "l": 0.878099, "colour": "RED"}
+    ]
+  },
+  "tags": [
+    "potting"
+  ],
+  "variations": {}
+}

@@ -1,0 +1,32 @@
+{
+  "routineId": "four-reds-four-ways",
+  "title": "Four Reds, Four Ways",
+  "descriptionLines": [
+    "This is an advanced long potting routine that practices four common long potting challenges seen in matches. Each shot should be played with the white from the brown spot.",
+    "Starting from the inside-most red (i.e. the red nearest the middle of the table), attempt a \"shot-to-nothing\", aiming to pot the red off three cushions and get back into the safety of the baulk end.",
+    "For the next red in, pot it while stunning the white off two cushions for position on the black into the same pocket.",
+    "On the third red, pot the red with top spin on the white, to come off the black cushion and back into baulk.",
+    "The final red should be near enough dead straight, and played as a straight stun shot to stay on the black."
+  ],
+  "externalLinks": [
+    {
+      "label": "Stephen Hendry's Cue Tips - This Will Improve Your Game More Than Playing Frames",
+      "url": "https://www.youtube.com/watch?v=huwR-H17rTo",
+      "type": "youtube"
+    }
+  ],
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.496550, "l": 0.228306, "colour": "WHITE"},
+      {"w": 0.206250, "l": 0.753012, "colour": "RED"},
+      {"w": 0.252664, "l": 0.753012, "colour": "RED"},
+      {"w": 0.299078, "l": 0.753012, "colour": "RED"},
+      {"w": 0.345492, "l": 0.753012, "colour": "RED"}
+    ]
+  },
+  "tags": [
+    "long-potting",
+    "match-situations"
+  ],
+  "variations": {}
+}

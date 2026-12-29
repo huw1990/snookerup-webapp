@@ -5,6 +5,13 @@
     "A good warm-up routine to get your cue arm going, dot the balls in a random order around the table and pot them in whatever order you want.",
     "Not having to plan red-colour-red-colour (and so on) makes position easier, but it can get tricky when you get down to the last few pots."
   ],
+  "externalLinks": [
+    {
+      "label": "Stephen Hendry's Cue Tips - 4 Practice Routines To Improve Your Snooker Game Fast!",
+      "url": "https://www.youtube.com/watch?v=DL-nE3GTgEM",
+      "type": "youtube"
+    }
+  ],
   "defaultBallsLayout": {
     "balls": [
       {"w": 0.251250, "l": 0.530120, "colour": "YELLOW"},
@@ -31,7 +38,7 @@
     ]
   },
   "tags": [
-    "positional-play"
+    "potting"
   ],
   "scoreUnit": "Pots",
   "unit": "balls",

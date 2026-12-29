@@ -4,6 +4,23 @@
   "descriptionLines": [
     "Put all colours on their spots, then try to clear them in order, i.e. yellow, green, brown, blue, pink, black."
   ],
+  "externalLinks": [
+    {
+      "label": "Stephen Hendry's Cue Tips - 4 Practice Routines To Improve Your Snooker Game Fast!",
+      "url": "https://www.youtube.com/watch?v=DL-nE3GTgEM",
+      "type": "youtube"
+    },
+    {
+      "label": "Stephen Hendry's Cue Tips - Don't Make These Mistakes When Clearing the Colours",
+      "url": "https://www.youtube.com/watch?v=lthLtUJawq0",
+      "type": "youtube"
+    },
+    {
+      "label": "Shaun Murphy Snooker - The Perfect Colour Clearance",
+      "url": "https://www.youtube.com/watch?v=iEm3W3HsPf0",
+      "type": "youtube"
+    }
+  ],
   "defaultBallsLayout": {
     "balls": [
       {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},

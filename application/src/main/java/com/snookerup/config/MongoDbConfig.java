@@ -6,6 +6,7 @@ import com.mongodb.ServerAddress;
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoClients;
 import com.snookerup.model.converters.BallStrikingStringConverter;
+import com.snookerup.model.converters.ExternalLinkTypeStringConverter;
 import com.snookerup.model.converters.ScoreUnitStringConverter;
 import com.snookerup.model.converters.UnitStringConverter;
 import lombok.RequiredArgsConstructor;
@@ -46,10 +47,11 @@ public class MongoDbConfig extends AbstractMongoClientConfiguration {
     @Value("${spring.data.mongodb.authentication-database}")
     private String authSource;
 
-    /** Converters for the Unit, ScoreUnit, BallStriking fields of a Routine, from String to the actual value. */
+    /** Converters for the Unit, ScoreUnit, BallStriking, ExternalLinkType fields of a Routine, from String to the actual value. */
     private final UnitStringConverter unitStringConverter;
     private final ScoreUnitStringConverter scoreUnitStringConverter;
     private final BallStrikingStringConverter ballStrikingStringConverter;
+    private final ExternalLinkTypeStringConverter externalLinkTypeStringConverter;
 
     @Override
     protected String getDatabaseName() {
@@ -85,7 +87,8 @@ public class MongoDbConfig extends AbstractMongoClientConfiguration {
         return new MongoCustomConversions(Arrays.asList(
                 unitStringConverter,
                 scoreUnitStringConverter,
-                ballStrikingStringConverter
+                ballStrikingStringConverter,
+                externalLinkTypeStringConverter
         ));
     }
 }

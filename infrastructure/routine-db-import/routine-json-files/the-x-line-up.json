@@ -7,6 +7,13 @@
     "Put the reds in lines between the pink and all middle/black pockets, close to the pink. If you use all 15 reds, this should be one line of three reds, and three lines of four reds, the line with the odd red is up to you.",
     "Alternative placements of the reds include placing some below the black instead of on the \"wings\"."
   ],
+  "externalLinks": [
+    {
+      "label": "Shaun Murphy Snooker - The X",
+      "url": "https://www.youtube.com/watch?v=sQnm8A7mqac",
+      "type": "youtube"
+    }
+  ],
   "defaultBallsLayout": {
     "balls": [
       {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},

@@ -1,0 +1,53 @@
+{
+  "routineId": "stephen-hendry-tough-table-challenge",
+  "title": "Stephen Hendry's Tough Table Challenge",
+  "descriptionLines": [
+    "The routine attempted by guests on Stephen Hendry's YouTube channel, this routine places balls all around the table, but only a few are in easily pottable positions, with the rest on or near the cushions, or blocking each other from potting as part of a pack",
+    "Pot the balls in order (i.e. red, colour, red, and so on), trying to make as high a break as possible."
+  ],
+  "externalLinks": [
+    {
+      "label": "Stephen Hendry's Cue Tips - Can Stephen Hendry Beat The Tough Table Challenge?",
+      "url": "https://www.youtube.com/watch?v=EX6CB8lV7No",
+      "type": "youtube"
+    }
+  ],
+  "defaultBallsLayout": {
+    "balls": [
+      {"w": 0.352390, "l": 0.228306, "colour": "YELLOW"},
+      {"w": 0.636767, "l": 0.228306, "colour": "GREEN"},
+      {"w": 0.496550, "l": 0.228306, "colour": "BROWN"},
+      {"w": 0.496550, "l": 0.501033, "colour": "BLUE"},
+      {"w": 0.496550, "l": 0.730372, "colour": "PINK"},
+      {"w": 0.496550, "l": 0.878099, "colour": "BLACK"},
+
+      {"w": 0.352390, "l": 0.063587, "colour": "RED"},
+      {"w": 0.636767, "l": 0.063587, "colour": "RED"},
+
+      {"w": 0.112500, "l": 0.246988, "colour": "RED"},
+      {"w": 0.887500, "l": 0.246988, "colour": "RED"},
+
+      {"w": 0.496550, "l": 0.602409, "colour": "RED"},
+
+      {"w": 0.112500, "l": 0.651271, "colour": "RED"},
+      {"w": 0.112500, "l": 0.804551, "colour": "RED"},
+
+      {"w": 0.887500, "l": 0.651271, "colour": "RED"},
+      {"w": 0.887500, "l": 0.804551, "colour": "RED"},
+
+      {"w": 0.496550, "l": 0.789500, "colour": "RED"},
+      {"w": 0.515000, "l": 0.775100, "colour": "RED"},
+      {"w": 0.485000, "l": 0.775100, "colour": "RED"},
+
+      {"w": 0.496550, "l": 0.819946, "colour": "RED"},
+
+      {"w": 0.352390, "l": 0.947791, "colour": "RED"},
+      {"w": 0.636767, "l": 0.947791, "colour": "RED"}
+    ]
+  },
+  "tags": [
+    "break-building",
+    "positional-play"
+  ],
+  "variations": {}
+}

@@ -24,7 +24,7 @@
       "description": "An array of links to external sites (e.g. YouTube), containing supplemental information about the routine",
       "type": "array",
       "items": {
-        "type": "string"
+        "$ref": "#/definitions/ExternalLink"
       }
     },
     "defaultBallsLayout": {
@@ -144,6 +144,25 @@
         }
       },
       "required": ["balls"]
+    },
+    "ExternalLink": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "A label, or title, describing the external link"
+        },
+        "url": {
+          "type": "string",
+          "description": "The external link URL"
+        },
+        "type": {
+          "type": "string",
+          "description": "An indicator of the type, so it can be styled differently in the UI.",
+          "enum": ["youtube", "website"]
+        }
+      },
+      "required": ["label", "url", "type"]
     }
   }
 }
