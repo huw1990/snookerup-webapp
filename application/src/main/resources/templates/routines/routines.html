@@ -20,8 +20,10 @@
                         </button>
                     </div>
                 </form>
-                <div class="relative mb-6">
-                    <div id="pill-carousel" class="flex gap-2 sm:gap-3 overflow-x-auto no-scrollbar scroll-smooth pb-2 px-1">
+            </div>
+            <div class="relative mb-6 w-full max-w-2xl lg:max-w-5xl xl:max-w-7xl mx-auto px-4">
+                <div id="pill-carousel" class="flex overflow-x-auto no-scrollbar scroll-smooth pb-2 px-1">
+                    <div class="flex gap-2 sm:gap-3 mx-auto">
                         <button th:each="tag : ${tags}" th:attr="data-tag-value=${tag}"
                                 class="tag-pill px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 text-white shadow-sm flex-shrink-0"
                                 th:classappend="${tag == selectedTag} ? 'bg-green-600' : 'bg-green-800'">
